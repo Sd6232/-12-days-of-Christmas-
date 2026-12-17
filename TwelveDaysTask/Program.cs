@@ -24,11 +24,58 @@ namespace TwelveDaysTask
             //Create a game so that the program asks the user which day a given gift is from and keep going until all the correct presents have been guessed
             //Create a scoring system so that if the person guesses all right first time, they get a perfect score, but it penalises them each time they get a guess wrong
             //Adapt your program so that the user has a choice at the start of which task they would like to do
-            Console.WriteLine("Enter day>>>");
-            day = Convert.ToInt32( Console.ReadLine() );
+            
+        Console.WriteLine("Enter day>>>");
+            int n = Convert.ToInt32(Console.ReadLine());
 
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            for()
+            if (n == 1)
+            {
+                Console.WriteLine($"On day {n} of Christmas my true love sent to me a {gifts[n - 1]}");
+            }
+            else
+            {
+                Console.WriteLine($"On day {n} of Christmas my true love sent to me {n} {gifts[n - 1]}");
+            }
+
+            Console.WriteLine();
+
+             Console.WriteLine($"On day {n} of Christmas my true love sent to me");
+            for (int i = n; i >= 1; i--)
+            {
+                if (i == 1 && n > 1)
+                {
+                    Console.WriteLine($"And a {gifts[0]}");
+                }
+                else if (i == 1)
+                {
+                    Console.WriteLine($"A {gifts[0]}");
+                }
+                else
+                {
+                    Console.WriteLine($"{i} {gifts[i - 1]}");
+                }
+            }
+            for (int day = 1; day <= 12; day++)
+            {
+                Console.WriteLine($"On day {day} of Christmas my true love sent to me");
+                for (int i = day; i >= 1; i--)
+                {
+                    if (i == 1 && day > 1)
+                    {
+                        Console.WriteLine($"And a {gifts[0]}");
+                    }
+                    else if (i == 1)
+                    {
+                        Console.WriteLine($"A {gifts[0]}");
+                    }
+                    else
+                    {
+                        Console.WriteLine($"{i} {gifts[i - 1]}");
+                    }
+                }
+                Console.WriteLine();
+            }
+        
 
         }
     }
