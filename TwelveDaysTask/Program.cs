@@ -24,7 +24,11 @@ namespace TwelveDaysTask
             //Create a game so that the program asks the user which day a given gift is from and keep going until all the correct presents have been guessed
             //Create a scoring system so that if the person guesses all right first time, they get a perfect score, but it penalises them each time they get a guess wrong
             //Adapt your program so that the user has a choice at the start of which task they would like to do
+            Console.WriteLine("Enter day>>>");
+            day = Convert.ToInt32( Console.ReadLine() );
 
+            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            for()
 
         }
     }
