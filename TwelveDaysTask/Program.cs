@@ -7,8 +7,8 @@ namespace TwelveDaysTask
         static void Main(string[] args)
         {
             string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            int day = 3;
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            int day1 = 3;
+            Console.WriteLine($"On the {day1}rd day of Christmas my true love sent to me {day1} {gifts[day1 - 1]}");
 
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
@@ -55,27 +55,19 @@ namespace TwelveDaysTask
                     Console.WriteLine($"{i} {gifts[i - 1]}");
                 }
             }
-            for (int day = 1; day <= 12; day++)
+            for (int j = 1; j <= n; j++)
             {
-                Console.WriteLine($"On day {day} of Christmas my true love sent to me");
-                for (int i = day; i >= 1; i--)
+                Console.WriteLine($"On day {n} of Christmas my true love sent to me {n} {gifts[n - 1]}");
+                for (int i = 1; j <= n; i++)
                 {
-                    if (i == 1 && day > 1)
-                    {
-                        Console.WriteLine($"And a {gifts[0]}");
-                    }
-                    else if (i == 1)
-                    {
-                        Console.WriteLine($"A {gifts[0]}");
-                    }
-                    else
-                    {
-                        Console.WriteLine($"{i} {gifts[i - 1]}");
-                    }
+                    Console.WriteLine($"{i} {gifts[i - 1]}");
+                    i--;
+                   
                 }
-                Console.WriteLine();
             }
-        
+            
+            
+
 
         }
     }
